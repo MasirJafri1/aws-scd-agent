@@ -1,0 +1,5 @@
+Meeting Notes — Sprint Day
+- Finalize AWS architecture diagram 45m P1
+- Record 3-min backup demo video 30 mins P2
+- Update Terraform variable docs 20m P3
+- Follow up with hackathon mentor on Bedrock quota 15m P2

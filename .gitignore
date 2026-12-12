@@ -1,0 +1,36 @@
+# Environments & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & local config
+.env
+.env.local
+*.pem
+*.key
+
+# Local database, uploads & generated artifacts
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Terraform
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/*.tfplan
+infra/crash.log
+infra/*.tfvars
+!infra/terraform.tfvars.example
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

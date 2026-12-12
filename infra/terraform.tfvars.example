@@ -1,0 +1,8 @@
+aws_region  = "ap-south-1"
+project_name = "universal-agent"
+enable_s3   = false
+enable_ec2  = false
+# When enabling EC2, set organizer-approved values:
+# vpc_id    = "vpc-xxxxxxxx"
+# subnet_id = "subnet-xxxxxxxx"
+# ami_id    = "ami-xxxxxxxx"

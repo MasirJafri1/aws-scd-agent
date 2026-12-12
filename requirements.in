@@ -1,0 +1,15 @@
+strands-agents
+openai
+boto3
+streamlit
+plotly
+sqlmodel
+pydantic
+pandas
+openpyxl
+pymupdf
+pillow
+ortools
+python-dotenv
+pytest
+ruff
